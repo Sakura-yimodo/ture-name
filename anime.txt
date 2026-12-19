@@ -570,6 +570,9 @@ Saikyou Degarashi Ouji no Anyaku Teii Arasoi => {[tmdbid=284581;type=tv]}
 #入间同学入魔了！
 Mairimashita! Iruma-kun => 入间同学入魔了！
 
+#魔法少女育成计划
+魔法少女育成计划 restart => 魔法少女育成计划.S2
+
 #泛用修正规则，用于去除多余文件名
 \[猎户手抄部\].*\/ => [猎户手抄部]
 \[Strange-Raw\].*\/ => [Strange-Raw]
